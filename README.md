@@ -58,3 +58,9 @@ This uses the Knots() interface in SageMath to load and analyze known knots (lik
 - Ensure `SagePythonPath.txt` contains a valid and working Python path for Sage
 
 warningを消す機能を追加してもいいかも
+
+## License
+
+Copyright (c) 2025 Akaghef
+
+Released under the MIT License; see [LICENSE](LICENSE).
